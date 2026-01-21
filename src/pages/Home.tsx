@@ -9,6 +9,7 @@ import PostgreSqlIcon from '../assets/icons/postgresql.svg?react';
 import CSharpIcon from '../assets/icons/csharp.svg?react';
 import { fadeIn, fadeInUp, fadeInLeft, fadeInRight, scaleIn, staggerFadeIn, float, cleanupAnimations } from '../utils/animations';
 import { scrollToSection, scrollToTop } from '../utils/utils';
+import godotImage from '@/assets/images/gameplay.png';
 
 export default function Home() {
     const navigate = useNavigate();
@@ -157,7 +158,7 @@ export default function Home() {
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                        <div className="work-card group relative aspect-video bg-slate-800 rounded-2xl overflow-hidden cursor-pointer hover:ring-4 ring-primary/50 transition-all border border-slate-700" style={{ backgroundImage: 'url(src/assets/images/gameplay.png)', backgroundSize: 'cover', backgroundPosition: 'center' }}>
+                        <div className="work-card group relative aspect-video bg-slate-800 rounded-2xl overflow-hidden cursor-pointer hover:ring-4 ring-primary/50 transition-all border border-slate-700" style={{ backgroundImage: `url(${godotImage})`, backgroundSize: 'cover', backgroundPosition: 'center' }}>
                             <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-90"></div>
 
                             <div className="absolute bottom-0 left-0 p-8 w-full z-10 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
@@ -186,7 +187,7 @@ export default function Home() {
                                 </div>
                                 <h3 className="text-2xl font-bold mb-2">Portifolio</h3>
                                 <p className="text-slate-300 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                                    Pintos Negros.
+                                    Portifolio.
                                 </p>
                             </div>
                         </div>

@@ -6,6 +6,9 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faClock, faProjectDiagram, faLayerGroup, faStar, faArrowRight, faCheck, faChevronDown } from '@fortawesome/free-solid-svg-icons';
 import { fadeIn, fadeInUp, staggerFadeIn, scaleIn, cleanupAnimations } from '../utils/animations';
 import { scrollToTop } from '../utils/utils';
+import dotnet from '@/assets/images/dotnetcore.png'
+
+
 
 export default function Skills() {
     useEffect(() => {
@@ -87,7 +90,7 @@ export default function Skills() {
                                 <FontAwesomeIcon icon={faArrowRight} className="text-[14px]" />
                             </button>
                         </div>
-                        <div className="w-full md:w-5/12 min-h-[240px] bg-center bg-no-repeat bg-[url('/src/assets/images/dotnetcore.png')] bg-cover rounded-xl bg-slate-200"></div>
+                        <div className="w-full md:w-5/12 min-h-[240px] bg-center bg-no-repeat bg-cover rounded-xl bg-slate-200" style={{ backgroundImage: `url(${dotnet})` }}></div>
                     </div>
 
                 </div>
@@ -107,7 +110,6 @@ export default function Skills() {
                     <SkillCategorySection
                         key={category.title}
                         category={{ ...category, skills: sortedSkills }}
-                        index={index}
                         bgClass={bgClass}
                         textColor={textColor}
                         subTextColor={subTextColor}
@@ -138,9 +140,8 @@ export default function Skills() {
     );
 }
 
-function SkillCategorySection({ category, index, bgClass, textColor, subTextColor, iconBg, borderColor }: {
+function SkillCategorySection({ category, bgClass, textColor, subTextColor, iconBg, borderColor }: {
     category: SkillCategory,
-    index: number,
     bgClass: string,
     textColor: string,
     subTextColor: string,

@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faEnvelope, faMapMarkerAlt, faChevronDown, faPaperPlane, faMap, faCheck } from '@fortawesome/free-solid-svg-icons';
-import { faWhatsapp, faLinkedin, faGithub, faDiscord, faTwitter, faInstagram } from '@fortawesome/free-brands-svg-icons';
+import { faWhatsapp, faLinkedin, faGithub, faInstagram } from '@fortawesome/free-brands-svg-icons';
 import { fadeInLeft, fadeInRight, scaleIn, cleanupAnimations } from '../utils/animations';
 import { SOCIAL_LINKS, CONTACT_INFO } from '../utils/socials';
 

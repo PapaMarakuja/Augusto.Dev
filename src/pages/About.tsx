@@ -5,6 +5,8 @@ import { useEffect } from 'react';
 import { fadeIn, fadeInUp, fadeInLeft, fadeInRight, scaleIn, staggerFadeIn, cleanupAnimations } from '../utils/animations';
 import { SOCIAL_LINKS } from '../utils/socials';
 import { Link } from 'react-router-dom';
+import perfil from '@/assets/images/perfil.jpg';
+import arqueira from '@/assets/images/arqueira_bolada.png';
 
 export default function About() {
     useEffect(() => {
@@ -82,7 +84,7 @@ export default function About() {
                             <div className="relative w-full max-w-[480px] aspect-square lg:aspect-[4/5] overflow-hidden rounded-2xl bg-slate-100 shadow-2xl">
                                 <div className="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent mix-blend-overlay"></div>
                                 <img
-                                    src="src/assets/images/perfil.jpg"
+                                    src={perfil}
                                     alt="Portrait of Augusto"
                                     className="h-full w-full object-cover"
                                 />
@@ -228,7 +230,7 @@ export default function About() {
                                 </div>
                                 <div className="pt-4">
                                     <a
-                                        href="https://github.com/augustodev/gamedev-studies"
+                                        href={SOCIAL_LINKS.github}
                                         target="_blank"
                                         rel="noreferrer"
                                         className="group inline-flex items-center gap-2 rounded-xl bg-white px-6 py-3.5 text-base font-bold text-slate-900 transition-colors hover:bg-indigo-50 hover:shadow-lg hover:shadow-indigo-500/20 active:scale-95"
@@ -241,7 +243,7 @@ export default function About() {
                             </div>
                             <div className="relative min-h-[300px] lg:min-h-full">
                                 <img
-                                    src="src/assets/images/arqueira_bolada.png"
+                                    src={arqueira}
                                     alt="Game Development Workspace"
                                     className="absolute inset-0 h-full w-full object-cover transition-opacity duration-500 hover:opacity-80"
                                 />
